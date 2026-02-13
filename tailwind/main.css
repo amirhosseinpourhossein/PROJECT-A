@@ -1,0 +1,280 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base{
+    div.product:nth-of-type(2)>div.slogan>h1{
+        @apply text-[black]
+     }
+}
+@layer components{
+    div.menu{
+        @apply w-full h-[45px] bg-[black]  
+
+
+    }
+    
+    div.menu>nav{
+        @apply w-full h-[100%]
+    }
+    div.menu>nav>ul{
+        @apply w-full h-[100%] list-none flex justify-center flex-wrap flex-row gap-12
+    }
+    div.menu>nav>ul>li{
+        @apply  w-auto h-[100%] 
+    }
+    div.menu>nav>ul>li>a{
+        @apply block no-underline text-[white]/75 text-[13px] leading-[45px] capitalize
+        hover:text-[white]/90   font-sans
+    }
+    div.iphone{
+        @apply w-full h-[580px] bg-[url('../images/iphone-14.jpg')] bg-cover bg-center 
+    }
+    div.iphone>div.slogan{
+        @apply w-[40%] h-[250px] m-auto text-center
+
+    }
+    div.iphone>div.slogan>h1{
+       @apply text-[55px] mt-9 font-semibold 
+    }
+    div.iphone>div.slogan>h6{
+        @apply text-[25px] font-semibold 
+    }
+    div.iphone>div.slogan>a{
+        @apply  inline-block font-normal mt-5 mx-5 text-[22px] text-[blue] hover:underline
+    }
+    div.watch{
+        @apply w-full h-[580px] bg-[url('../images/watch.jpeg')] bg-cover bg-center mt-[15px]
+    }
+    div.watch>div.slogan{
+        @apply w-[40%] h-[250px] m-auto text-center text-[white]
+
+    }
+    div.watch>div.slogan>h1{
+       @apply text-[50px] mt-9 font-semibold text-[white]
+    }
+    div.watch>div.slogan>h6{
+        @apply text-[25px] font-semibold text-[white]
+    }
+    div.watch>div.slogan>a{
+        @apply  inline-block font-normal mt-5 mx-5 text-[22px] text-[blue] hover:underline
+    }
+    div.watch>div.slogan>h6:nth-of-type(1){
+        @apply text-[red]
+    }
+    div.product{
+        @apply inline-block w-[49%] h-[550px] mx-1 mt-3 bg-cover bg-center relative
+    }
+    div.product>div.slogan{
+        @apply w-[40%] h-[250px] m-auto text-center absolute left-[30%]
+    }
+    div.product>div.slogan>h1{
+        @apply text-[43px] mt-7 font-semibold text-[white]
+     }
+     div.product>div.slogan>h6{
+         @apply text-[22px] font-semibold text-[white]
+     }
+     div.product>div.slogan>a{
+         @apply  inline-block font-normal mt-2 mx-5 text-[22px] text-[#306adc] hover:underline
+     }
+     div.product>img{
+        @apply w-full h-[100%] object-cover
+
+     }
+     div.product-2{
+        @apply inline-block w-[49%] h-[550px] mx-1 mt-3 bg-cover bg-center relative
+    }
+    div.product-2>div.slogan{
+        @apply w-[40%] h-[250px] m-auto text-center absolute left-[30%]
+    }
+    div.product-2>div.slogan>h1{
+        @apply text-[43px] mt-7 font-semibold text-[black]
+     }
+     div.product-2>div.slogan>h6{
+         @apply text-[22px] font-semibold text-[black]
+     }
+     div.product-2>div.slogan>a{
+         @apply  inline-block font-normal mt-2 mx-5 text-[22px] text-[#306adc] hover:underline
+     }
+     div.product-2>img{
+        @apply w-full h-[100%] object-cover
+
+     }
+     div.product-3{
+        @apply inline-block w-[49%] h-[550px] mx-1 mt-3 bg-cover bg-center relative
+    }
+    div.product-3>div.slogan{
+        @apply w-[40%] h-[250px] m-auto text-center absolute left-[30%]
+    }
+    div.product-3>div.slogan>h1{
+        @apply text-[43px] mt-7 font-semibold text-[black]
+     }
+     div.product-3>div.slogan>h6{
+         @apply text-[22px] font-semibold text-[black]
+     }
+     div.product-3>div.slogan>h6:nth-of-type(1){
+        @apply text-[orange] text-[19px]
+     }
+     div.product-3>div.slogan>a{
+         @apply  inline-block font-normal mt-2 mx-5 text-[22px] text-[#306adc] hover:underline
+     }
+     div.product-3>img{
+        @apply w-full h-[100%] object-cover
+
+     }
+     div.product-4{
+        @apply inline-block w-[49%] h-[550px] mx-1 mt-3 bg-cover bg-center relative
+    }
+    div.product-4>div.slogan{
+        @apply w-[40%] h-[250px] m-auto text-center absolute left-[30%]
+    }
+    div.product-4>div.slogan>h1{
+        @apply text-[43px] mt-7 font-semibold text-[white]
+     }
+     div.product-4>div.slogan>h6{
+         @apply text-[22px] font-semibold text-[white]
+     }
+     div.product-4>div.slogan>a{
+         @apply  inline-block font-normal mt-2 mx-5 text-[22px] text-[#306adc] hover:underline
+     }
+     div.product-4>img{
+        @apply w-full h-[100%] object-cover
+
+     }
+     div.product-5{
+        @apply inline-block w-[49%] h-[550px] mx-1 mt-3 bg-cover bg-center relative
+    }
+    div.product-5>div.slogan{
+        @apply w-[40%] h-[250px] m-auto text-center absolute left-[30%]
+    }
+    div.product-5>div.slogan>h1{
+        @apply text-[43px] mt-7 font-semibold text-[black]
+     }
+     div.product-5>div.slogan>h6{
+         @apply text-[22px] font-semibold text-[black]
+     }
+     div.product-5>div.slogan>a{
+         @apply  inline-block font-normal mt-2 mx-5 text-[22px] text-[#306adc] hover:underline
+     }
+     div.product-5>img{
+        @apply w-full h-[100%] object-cover
+
+     }
+     div.product-6{
+        @apply inline-block w-[49%] h-[550px] mx-1 mt-3 bg-cover bg-center relative
+    }
+    div.product-6>div.slogan{
+        @apply w-[40%] h-[250px] m-auto text-center absolute left-[30%]
+    }
+    div.product-6>div.slogan>h1{
+        @apply text-[43px] mt-7 font-semibold text-[black]
+     }
+     div.product-6>div.slogan>h6{
+         @apply text-[22px] font-semibold text-[black]
+     }
+     div.product-6>div.slogan>a{
+         @apply  inline-block font-normal mt-2 mx-5 text-[22px] text-[#306adc] hover:underline
+     }
+     div.product-6>img{
+        @apply w-full h-[100%] object-cover
+
+     }
+     div.footer{
+       @apply w-[100%] h-[820px] bg-[#c2bfbf7a] mt-3
+     }
+     div.footer>div.tip{
+        @apply w-[70%] h-[100%] m-auto flex flex-col
+     }
+     div.footer>div.tip>div.tip-1{
+        @apply w-full h-[25%] border-b-2 border-[#a8a0a0]
+     }
+     div.footer>div.tip>div.tip-1>p{
+        @apply text-[12px] m-[10px]
+     }
+     div.footer>div.tip>div.tip-1>p>a{
+        @apply hover:underline
+     }
+     div.footer>div.tip>div.tip-1{
+        @apply w-[100%] block
+     }
+     div.footer>div.tip>div.services{
+        @apply w-[100%] h-[75%] flex flex-row flex-wrap
+     }
+     div.footer>div.tip>div.services>div{
+        @apply w-[19%] h-[100%]  ml-2 relative
+     }
+     
+     div.footer>div.tip>div.services>div>ul{
+        @apply h-[30px] w-[100%] mt-1 
+     }
+     div.footer>div.tip>div.services>div>ul>a{
+        @apply text-[12px] mt-8 font-bold block
+
+     }
+     div.footer>div.tip>div.services>div>ul>li{
+        @apply w-[auto] h-[inherit]
+     }
+     div.footer>div.tip>div.services>div>ul>li>a{
+        @apply block leading-[30px] text-[12px] font-normal hover:underline
+     }
+     div.footer>div.tip>div.foter{
+        @apply w-full h-[90px] flex flex-col flex-wrap 
+     }
+     
+     div.footer>div.tip>div.foter>div.copyright{
+        @apply w-[100%] h-[50%]  flex flex-row flex-wrap
+     }
+     div.footer>div.tip>div.foter>div.copyright>div.copy{
+        @apply w-[auto] h-[70%]
+     }
+     div.footer>div.tip>div.foter>div.copyright>div.copy>p{
+        @apply text-[12px] leading-[24px]
+     }
+     div.footer>div.tip>div.foter>div.copyright>div.privacy{
+        @apply w-[90px] h-[70%] text-center ml-10 mt-[4px] border-r-2 border-[#a8a0a0]
+     }
+     div.footer>div.tip>div.foter>div.copyright>div.privacy>a{
+        @apply block text-[12px] leading-[21px] hover:underline
+     }
+     div.footer>div.tip>div.foter>div.copyright>div.terms{
+        @apply w-[90px] h-[70%] text-center  mt-[4px] border-r-2 border-[#a8a0a0]
+     }
+     div.footer>div.tip>div.foter>div.copyright>div.terms>a{
+        @apply block text-[12px] leading-[21px] hover:underline
+     }
+     div.footer>div.tip>div.foter>div.copyright>div.sales{
+        @apply w-[120px] h-[70%] text-center  mt-[4px] border-r-2 border-[#a8a0a0]
+     }
+     div.footer>div.tip>div.foter>div.copyright>div.sales>a{
+        @apply block text-[12px] leading-[21px] hover:underline
+     }
+     div.footer>div.tip>div.foter>div.copyright>div.legal{
+        @apply w-[50px] h-[70%] text-center  mt-[4px] border-r-2 border-[#a8a0a0]
+     }
+     div.footer>div.tip>div.foter>div.copyright>div.legal>a{
+        @apply block text-[12px] leading-[21px] hover:underline
+     }
+     div.footer>div.tip>div.foter>div.copyright>div.map{
+        @apply w-[70px] h-[70%] text-center  mt-[4px] 
+     }
+     div.footer>div.tip>div.foter>div.copyright>div.map>a{
+        @apply block text-[12px] leading-[21px] hover:underline
+     }
+     div.footer>div.tip>div.foter>div.address{
+        @apply w-[100%] h-[48%]  border-b-2 border-[#a8a0a0]
+     }
+     div.footer>div.tip>div.foter>div.address>p{
+        @apply text-[12px] 
+     }
+     div.footer>div.tip>div.foter>div.address>p>a{
+        @apply text-[blue] hover:underline
+     }
+     div.footer>div.tip>div.foter>div.copyright>div.usa{
+        @apply w-[350px] h-[100%]  text-right
+     }
+     div.footer>div.tip>div.foter>div.copyright>div.usa>a{
+        @apply block text-[12px] leading-[24px] hover:underline
+
+     }
+     
+    
+}
